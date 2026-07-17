@@ -1,0 +1,3 @@
+id,Home Team,Away Team,Competition,Country,avg goals home,away goals avg,home ga avg,away ga avg,home scored rate,away scored rate,over 2.5 %,btts %,0-0 rate,first half goal,home rank,away rank,quality,notes,unused
+messy-001,  Équipe Nord  , Sud Club ,Messy League,Iceland,1,6,1,1,0,9,1,4,65%,N/A,52%,48%,0,10,57%,3,8,GOOD,accents and blanks,x
+messy-002,Bad Data,Other Team,Messy League,Iceland,-1,2,abc,0,8,1,2,62%,44%,120%,55%,-5%,52%,-3,4,LOW,partial invalid line,x

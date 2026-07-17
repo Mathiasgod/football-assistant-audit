@@ -1,0 +1,9 @@
+match_id,provider,bookmaker,market,selection,odds_decimal,last_update,is_live,home_team,away_team,competition
+2026-06-25-psg-om,csv,ExampleBook,CORRECT_SCORE_0_0,0-0,8.2,2026-06-26T12:00:00+00:00,false,Paris SG,Marseille,Ligue 1
+2026-06-25-psg-om,csv,ExampleBook,MATCH_ODDS_DRAW,DRAW,3.65,2026-06-26T12:00:00+00:00,false,Paris SG,Marseille,Ligue 1
+2026-06-25-psg-om,csv,ExampleBook,OVER_25,OVER,1.82,2026-06-26T12:00:00+00:00,false,Paris SG,Marseille,Ligue 1
+2026-06-25-psg-om,csv,ExampleBook,UNDER_25,UNDER,1.96,2026-06-26T12:00:00+00:00,false,Paris SG,Marseille,Ligue 1
+2026-06-25-psg-om,csv,ExampleBook,BTTS_YES,YES,1.74,2026-06-26T12:00:00+00:00,false,Paris SG,Marseille,Ligue 1
+2026-06-25-psg-om,csv,ExampleBook,BTTS_NO,NO,2.08,2026-06-26T12:00:00+00:00,false,Paris SG,Marseille,Ligue 1
+2026-06-25-psg-om,csv,ExampleBook,UNDER_05_HT,UNDER,2.55,2026-06-26T12:00:00+00:00,false,Paris SG,Marseille,Ligue 1
+2026-06-25-friendly-lowdata,csv,ExampleBook,OVER_05_HT,OVER,1.58,2026-06-26T12:05:00+00:00,false,Team A,Team B,Club Friendly

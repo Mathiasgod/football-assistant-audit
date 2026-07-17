@@ -1,0 +1,3 @@
+match id,home team,away team,competition,country,home goals avg,away goals avg,home ga avg,away ga avg,home scored %,away scored %,home conceded %,away conceded %,over 1.5 %,over 2.5 %,btts %,0-0 rate,first half goal,draw %,quality,notes,extra column
+sample-001,North City,South Town,Example League,Norway,1.7,1.4,1.1,1.3,74%,68%,62%,66%,78%,55%,58%,6%,61%,27%,GOOD,clean export,ignored
+sample-002,East FC,West United,Example League,Sweden,1.2,0.9,0.8,1.5,62%,42%,38%,70%,64%,41%,36%,14%,48%,33%,MEDIUM,lower BTTS profile,ignored

@@ -1,0 +1,55 @@
+{
+  "matches": [
+    {
+      "match_id": "2026-06-25-psg-om",
+      "match_date": "2026-06-25",
+      "kickoff_time": "21:00",
+      "competition": "Ligue 1",
+      "country": "France",
+      "home_team": "Paris SG",
+      "away_team": "Marseille",
+      "status": "scheduled",
+      "home_form": [0.8, 0.7, 0.9, 0.6, 0.8],
+      "away_form": [0.5, 0.4, 0.6, 0.5, 0.5],
+      "home_xg_for": 2.1,
+      "home_xg_against": 0.9,
+      "away_xg_for": 1.3,
+      "away_xg_against": 1.5,
+      "home_injury_risk": 0.15,
+      "away_injury_risk": 0.2,
+      "motivation_index": 0.85,
+      "data_quality": 0.82,
+      "market": {
+        "home_odds": 1.82,
+        "draw_odds": 3.7,
+        "away_odds": 4.4,
+        "opening_home_odds": 1.9,
+        "opening_draw_odds": 3.6,
+        "opening_away_odds": 4.1,
+        "liquidity_index": 0.72,
+        "suspended": false
+      }
+    },
+    {
+      "match_id": "2026-06-25-friendly-lowdata",
+      "match_date": "2026-06-25",
+      "kickoff_time": "18:30",
+      "competition": "Club Friendly",
+      "country": "International",
+      "home_team": "Team A",
+      "away_team": "Team B",
+      "status": "scheduled",
+      "home_form": [0.4, 0.5],
+      "away_form": [0.4, 0.5],
+      "home_xg_for": 1.1,
+      "home_xg_against": 1.4,
+      "away_xg_for": 1.0,
+      "away_xg_against": 1.3,
+      "home_injury_risk": 0.4,
+      "away_injury_risk": 0.35,
+      "motivation_index": 0.3,
+      "data_quality": 0.35,
+      "tags": ["friendly"]
+    }
+  ]
+}

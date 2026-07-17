@@ -1,0 +1,10 @@
+date,match_id,match_time,competition,country,home_team,away_team,status,notes
+2026-06-25,nor-001,18:00,Eliteserien,Norway,Bergen North,Oslo East,SCHEDULED,complete priority fixture
+2026-06-25,swe-001,19h30,Allsvenskan,Sweden,Stockholm Blue,Malmo Red,SCHEDULED,time with h format
+2026-06-25,fin-001,18.00,Veikkausliiga,Finland,Helsinki FC,Turku City,SCHEDULED,time with dot format
+2026-06-25,ice-001,,Iceland Premier,Iceland,Reykjavik Stars,Akureyri Town,UNKNOWN,missing time
+2026-06-25,den-001,20:00,,Denmark,Copenhagen West,Aarhus South,SCHEDULED,missing competition
+2026-06-25,fra-001,21:00,Ligue 2,France,Lyon River,Nantes Atlantic,LIVE,live status sample
+2026-06-26,eng-001,17:45,Championship,England,Leeds White,Bristol Blue,POSTPONED,postponed sample
+2026-06-26,sec-001,16:00,Nordic Second League,Faroe Islands,Torshavn Local,Klaksvik North,SCHEDULED,secondary low-info league
+

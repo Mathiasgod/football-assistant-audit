@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "match_id": "api-football-900",
+      "source": "api_football_history",
+      "home_goals_for_avg": 2.0,
+      "away_goals_for_avg": 1.0,
+      "home_goals_against_avg": 1.0,
+      "away_goals_against_avg": 1.0,
+      "home_scored_rate": 1.0,
+      "away_scored_rate": 1.0,
+      "home_conceded_rate": 1.0,
+      "away_conceded_rate": 1.0,
+      "over_15_rate": 1.0,
+      "over_25_rate": 0.5,
+      "btts_rate": 1.0,
+      "zero_zero_rate": 0.0,
+      "first_half_goal_rate": 1.0,
+      "draw_rate": 0.5,
+      "home_form_score": 1.0,
+      "away_form_score": 0.3333,
+      "data_quality": "GOOD",
+      "notes": "historical_auto_generated; home_matches_count=5; away_matches_count=5; source_history=api_football",
+      "current_form_available": true,
+      "baseline_available": false
+    }
+  ],
+  "software_approved": 0
+}
